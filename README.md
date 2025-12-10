@@ -1,0 +1,2 @@
+# Npc
+Enclave Npc
